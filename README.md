@@ -15,7 +15,7 @@ This is a simple Java Warehouse Inventory Management System using ArrayList.
 2. Run: java Warehouse
 
 ## Sample Output
---- Warehouse Menu ---
+------Warehouse Menu------
 1. Add Item
 2. Remove Item
 3. Update Quantity
