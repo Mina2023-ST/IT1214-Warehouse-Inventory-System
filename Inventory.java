@@ -49,7 +49,7 @@ public class Inventory {
         System.out.println("Item not found!");
     }
 
-    // Search by name
+    
     public void searchByName(String name) {
         for (Item item : items) {
             if (item.getItemName().equalsIgnoreCase(name)) {
